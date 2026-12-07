@@ -159,9 +159,9 @@ Humanizer numbers the patterns from strongest and most common to weakest. It edi
 
 | # | Pattern | Before | After |
 |---|---------|--------|-------|
-| 19 | **Bold as decoration** | "**OKRs**, **KPIs**"; "**Performance:** Performance improved" | Remove the bold; turn a labeled list into prose |
+| 19 | **Bold as decoration** | "**OKRs**, **KPIs**"; "**Performance:** Performance improved" | Remove the bold; turn a labeled or short list into prose; strip Markdown that won't render |
 | 20 | **Decorative headings** | "Strategic Negotiations And Partnerships", "🚀 Launch Phase:", "The decision, on one screen" | Sentence case; remove emojis and arrows; name what the section holds |
-| 21 | **Curly quotation marks** (*weak alone*) | `said “the project”` | `said "the project"` |
+| 21 | **Curly quotes and unusual characters** | `said “the project”`, "≈ 0.73", "✅ Done" | Straight quotes; write the word for ≈, ≥, →, and marker emojis |
 
 ### E. Leftovers from the chat and the draft
 
@@ -215,6 +215,7 @@ Humanizer numbers the patterns from strongest and most common to weakest. It edi
 - [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) is the source for the pattern list.
 - [WikiProject AI Cleanup](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup) maintains the page.
 - El Attar, Dönmez, Maurer, and Falenska, ["A Systematic Analysis of Linguistic Features in AI-Generated English Text Detection Across Domains and Models"](https://arxiv.org/abs/2606.04177) (2026) is the source for the caution that most signals change with the model and the text type.
+- [Pangram: Signs of AI writing](https://www.pangram.com/signs-of-ai-writing) (2026) is the source for the frequencies of unusual characters and raw Markdown.
 
 ## Version history
 

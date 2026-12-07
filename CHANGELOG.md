@@ -1,5 +1,14 @@
 # Changelog
 
+## 4.2.0
+
+Added tells from Pangram's "Signs of AI writing" to existing patterns. 27 patterns total.
+
+- §21 is now "Curly quotes and unusual characters". It covers ≈, ≥, → and ─ in prose, and ⚠, ✅, ❌, or keycap digits used as markers.
+- §19 now covers short answers split into dashed lists and Markdown left in places that do not render it.
+- §22 now lists "Sure! Here's a..." and "I'd be happy to".
+- Cited Pangram in the Source section and the README sources.
+
 ## 4.1.0
 
 Merged upstream 4.0.0 and its unreleased changes into this fork.

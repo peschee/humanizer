@@ -7,7 +7,7 @@ description: |
   language, stock AI words, bold labels, or filler.
 license: MIT
 metadata:
-  version: "4.1.0"
+  version: "4.2.0"
 ---
 
 # Humanizer: remove AI writing patterns
@@ -359,7 +359,7 @@ Templates and visual editors also produce clean formatting. The tell is decorati
 
 ### 19. Bold as decoration
 
-**Problem:** Words are bolded without a reason, and vertical lists give every item a bold label and a colon. Remove the bold. Turn a labeled list into prose when the labels carry no information of their own.
+**Problem:** Words are bolded without a reason, and vertical lists give every item a bold label and a colon. Remove the bold. Turn a labeled list into prose when the labels carry no information of their own. A short answer split into a dashed list fits in one sentence. Strip Markdown from text that will not render it, like email.
 
 **Before:**
 > It blends **OKRs (Objectives and Key Results)**, **KPIs (Key Performance Indicators)**, and visual strategy tools such as the **Business Model Canvas (BMC)** and **Balanced Scorecard (BSC)**.
@@ -392,9 +392,9 @@ Templates and visual editors also produce clean formatting. The tell is decorati
 **After:**
 > The product launches in Q3. Users prefer simplicity.
 
-### 21. Curly quotation marks
+### 21. Curly quotes and unusual characters
 
-**Problem:** Curly quotes (“...”) appear where the writer or target format uses straight quotes ("..."). Most editors auto-curl, so this is *weak alone*.
+**Problem:** Curly quotes (“...”) appear where the writer or target format uses straight quotes ("..."). Most editors auto-curl, so this is *weak alone*. Characters no one types are stronger: ≈ and ≥ in prose, → between steps, ─ lines, and ⚠, ✅, ❌, or 1⃣ markers. Write the word. Keep them in math, code, and UI text.
 
 **Before:**
 > He said “the project is on track” but others disagreed.
@@ -408,7 +408,7 @@ Remove these outright.
 
 ### 22. Chatbot residue
 
-**Watch for:** I hope this helps, Of course!, Certainly!, Great question!, You're absolutely right, Would you like..., Want me to...?, Should I continue?, let me know, here is a...
+**Watch for:** I hope this helps, Of course!, Certainly!, Great question!, You're absolutely right, Would you like..., Want me to...?, Should I continue?, let me know, here is a..., Sure! Here's a..., I'd be happy to
 
 **Problem:** A chatbot's greeting, praise, offer, or closing remains in text that should stand on its own. It is the clearest tell in this list and the easiest to miss when it wraps real content. Remove the wrapper and keep the content.
 
@@ -518,4 +518,4 @@ Keep the details that carry the writer's voice unless they hurt the meaning:
 
 ## Source
 
-The patterns come from Wikipedia's ["Signs of AI writing"](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), maintained by WikiProject AI Cleanup, and from reviews of AI-generated text on Wikipedia and elsewhere. Most of these signals change with the model and the text type: El Attar, Dönmez, Maurer, and Falenska, "A Systematic Analysis of Linguistic Features in AI-Generated English Text Detection Across Domains and Models" ([arXiv:2606.04177](https://arxiv.org/abs/2606.04177), 2026), which covers 30 LLMs.
+The patterns come from Wikipedia's ["Signs of AI writing"](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), maintained by WikiProject AI Cleanup, and from reviews of AI-generated text on Wikipedia and elsewhere. Most of these signals change with the model and the text type: El Attar, Dönmez, Maurer, and Falenska, "A Systematic Analysis of Linguistic Features in AI-Generated English Text Detection Across Domains and Models" ([arXiv:2606.04177](https://arxiv.org/abs/2606.04177), 2026), which covers 30 LLMs. Pangram's ["Signs of AI writing"](https://www.pangram.com/signs-of-ai-writing) adds to §19 and §21.
